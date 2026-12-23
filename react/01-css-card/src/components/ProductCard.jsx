@@ -10,8 +10,7 @@ const ProductCard = () => {
             <div className="product-details">
                 <p className="rating">
                     <Star size={28} color='blue' fill='blue'/>
-                   
-                                       
+                                                         
                      (1,248)
                 </p>
 
